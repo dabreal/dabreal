@@ -1,4 +1,4 @@
-# Hola, soy Daniel Breva 👋
+# Hola, soy Daniel Breva 👋🏻
 
 Soy desarrollador web de Valencia, ingeniero multimedia por la Universitat de València. Me gusta construir productos digitales intuitivos, accesibles y escalables, cuidando tanto el diseño como el código.
 
