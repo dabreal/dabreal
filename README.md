@@ -1,8 +1,8 @@
 # Hola, soy Daniel Breva 👋
 
-Soy desarrollador web de Valencia e ingeniero multimedia por la Universitat de València. Me gusta construir productos que se entiendan bien y se usen sin pensar, cuidando tanto el diseño como el código.
+Soy desarrollador web de Valencia, ingeniero multimedia por la Universitat de València. Me gusta construir productos digitales intuitivos, accesibles y escalables, cuidando tanto el diseño como el código.
 
-[Portfolio](https://dabreal.github.io/portfolio_web/) · [LinkedIn](https://www.linkedin.com/in/daniel-breva/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0A161F?style=for-the-badge)](https://dabreal.github.io/portfolio_web/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-breva/)
 
 ## 🙋 Sobre mí
 
