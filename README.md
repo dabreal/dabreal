@@ -6,7 +6,9 @@ Soy desarrollador web de Valencia, ingeniero multimedia por la Universitat de Va
 
 ## 🙋 Sobre mí
 
-Vengo de una etapa en consultoría tecnológica, donde aprendí a trabajar en equipo sobre un producto grande, y ahora sigo creando por mi cuenta webs para pequeños negocios. También me gusta experimentar con IA aplicada a productos reales, como hice en mi trabajo de fin de grado.
+Soy un desarrollador web apasionado por crear productos desde la idea hasta que están en producción. Disfruto tanto del diseño 🎨 como del código 🛠️, y me siento cómodo trabajando en ambos lados. Me encanta crear interfaces atractivas y funcionales, y al mismo tiempo resolver bien la parte técnica. Cada día es una oportunidad para aprender algo nuevo y mejorar como desarrollador 🚀.
+
+¿Te gustaría ver más? Echa un vistazo a mi portfolio, donde podrás conocer más a fondo mi trabajo, ver mis proyectos y, si te apetece, ¡darme feedback o contactarme para colaborar! 😊✨
 
 ## ⚙️ Lenguajes y herramientas
 
