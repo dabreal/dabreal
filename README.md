@@ -1,16 +1,12 @@
 # Hola, soy Daniel Breva 👋
 
-**Desarrollador Web · UX/UI | Angular · TypeScript · React** — Valencia, España
-
-Ingeniero Multimedia por la Universitat de València. Construyo productos digitales intuitivos, accesibles y escalables, del diseño al código.
+Soy desarrollador web de Valencia e ingeniero multimedia por la Universitat de València. Me gusta construir productos que se entiendan bien y se usen sin pensar, cuidando tanto el diseño como el código.
 
 [Portfolio](https://dabreal.github.io/portfolio_web/) · [LinkedIn](https://www.linkedin.com/in/daniel-breva/)
 
 ## 🙋 Sobre mí
 
-- En Capgemini trabajé en una librería corporativa de 25-30 componentes con Angular, TypeScript y Lit/Web Components, con Storybook, tests y revisiones de pull requests aprobadas.
-- Como freelance desarrollo webs para pequeños negocios, como [Soma Centre Psicologia](https://somacentrepsicologia.com), en producción con Astro y TypeScript.
-- Mi TFG, WardrobeAI, aplica IA multimodal a un producto real y fue calificado con un 9,5.
+Vengo de una etapa en consultoría tecnológica, donde aprendí a trabajar en equipo sobre un producto grande, y ahora sigo creando por mi cuenta webs para pequeños negocios. También me gusta experimentar con IA aplicada a productos reales, como hice en mi trabajo de fin de grado.
 
 ## ⚙️ Lenguajes y herramientas
 
@@ -27,7 +23,12 @@ Ingeniero Multimedia por la Universitat de València. Construyo productos digita
 
 ## 🤖 IA y forma de trabajar
 
-IA aplicada al producto y al flujo de trabajo: IA multimodal en WardrobeAI, Spec-Driven Development y herramientas de IA con criterio, revisando siempre lo que generan.
+![IA multimodal](https://img.shields.io/badge/IA_multimodal-6D28D9?style=for-the-badge)
+![Spec-Driven Development](https://img.shields.io/badge/Spec--Driven_Development-0F766E?style=for-the-badge)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-24292F?style=for-the-badge&logo=github&logoColor=white)
+
+Uso la IA como una herramienta más: para pensar mejor, prototipar antes y revisar lo que hago, sin dejar de entender el código que entrego.
 
 ## 🚀 Proyectos destacados
 
@@ -37,3 +38,13 @@ IA aplicada al producto y al flujo de trabajo: IA multimodal en WardrobeAI, Spec
 | [My-chat-app](https://github.com/dabreal/My-chat-app) | Chat en tiempo real | Angular, Ionic, TypeScript, Firebase |
 | [CampingsCV](https://github.com/dabreal/CampingsCV-app) | Campings de la Comunitat Valenciana con datos abiertos | Kotlin, Jetpack Compose |
 | [EcoSwap](https://github.com/dabreal/EcoSwap-app) | Intercambio de ropa de segunda mano | Kotlin, Jetpack Compose |
+
+## 💼 Experiencia
+
+**Capgemini** — Desarrollador Front-End, abr.–sep. 2026. Librería corporativa de 25-30 componentes con Angular, TypeScript y Lit/Web Components, con Storybook y tests.
+
+**Freelance** — Desarrollo web para pequeños negocios desde oct. 2026, como [Soma Centre Psicologia](https://somacentrepsicologia.com), en producción.
+
+## 🎓 Formación
+
+Grado en Ingeniería Multimedia, Universitat de València, 2022–2026. Trabajo de fin de grado, WardrobeAI, calificado con un 9,5.
