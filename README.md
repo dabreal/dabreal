@@ -2,7 +2,7 @@
 
 Soy desarrollador web de Valencia, ingeniero multimedia por la Universitat de València. Me gusta construir productos digitales intuitivos, accesibles y escalables, cuidando tanto el diseño como el código.
 
-Busco oportunidades dinámicas y desafiantes donde aportar mi perfil técnico, en equipos donde haga falta alguien autónomo y curioso, capaz de entender el negocio, bajar una idea a especificaciones e iterar con feedback apoyándose en IA.
+Busco oportunidades dinámicas y desafiantes donde aportar mi perfil técnico, en equipos donde haga falta alguien que sepa trabajar en equipo, disciplinado y curioso, capaz de entender el negocio, bajar una idea a especificaciones e iterar con feedback apoyándose en IA.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A161F?style=for-the-badge)](https://dabreal.github.io/portfolio_web/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-breva/)
 
